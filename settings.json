@@ -31,5 +31,6 @@
   "editor.fontWeight": "normal",
   "editor.fontFamily": "JetBrains Mono",
   "terminal.integrated.defaultProfile.windows": "Git Bash",
-  "typescript.updateImportsOnFileMove.enabled": "always"
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "reactSnippets.settings.importReactOnTop": false
 }

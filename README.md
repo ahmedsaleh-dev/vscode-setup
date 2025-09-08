@@ -59,6 +59,7 @@ This repository contains my personal **Visual Studio Code setup** — including 
   "editor.fontWeight": "normal",
   "editor.fontFamily": "JetBrains Mono",
   "terminal.integrated.defaultProfile.windows": "Git Bash",
-  "typescript.updateImportsOnFileMove.enabled": "always"
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "reactSnippets.settings.importReactOnTop": false
 }
 ```
